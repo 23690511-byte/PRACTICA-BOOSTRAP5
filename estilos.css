@@ -1,0 +1,151 @@
+/* estilos.css - Estilos base compatibles con Bootstrap */
+
+:root {
+    --primary-color: #8B0000;
+    --secondary-color: #D4AF37;
+    --dark-color: #1a1a1a;
+    --light-color: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+/* Mantenemos algunos estilos originales para compatibilidad */
+#contenedor {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Estilos para mantener compatibilidad con elementos existentes */
+header {
+    background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+    color: white;
+    padding: 20px 0;
+}
+
+#logo {
+    text-align: center;
+    padding: 10px;
+}
+
+#slogan {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navegación mejorada */
+nav {
+    background-color: var(--primary-color);
+    padding: 15px 0;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--secondary-color);
+}
+
+/* Sidebar mejorado */
+aside {
+    background-color: var(--dark-color);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Sección principal */
+section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Footer mejorado */
+footer {
+    background-color: var(--dark-color);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+/* Imágenes responsivas */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+    border-radius: 8px;
+}
+
+/* Estilos para la página multimedia */
+.videos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+iframe {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    max-width: 100%;
+}
+
+/* Estilos para la tabla de canciones */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #dee2e6;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #contenedor {
+        width: 100%;
+        padding: 0 15px;
+    }
+    
+    nav a {
+        display: block;
+        margin: 10px 0;
+        text-align: center;
+    }
+    
+    .videos {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    iframe {
+        width: 100%;
+        height: 215px;
+    }
+}

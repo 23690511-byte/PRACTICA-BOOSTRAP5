@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Natanael Cano - Multimedia</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #8B0000;
+            --secondary-color: #D4AF37;
+            --dark-color: #1a1a1a;
+            --light-color: #f8f9fa;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 76px;
+        }
+        
+        .navbar-custom {
+            background-color: var(--primary-color);
+        }
+        
+        .navbar-custom .navbar-brand, 
+        .navbar-custom .nav-link {
+            color: white;
+        }
+        
+        .navbar-custom .nav-link:hover {
+            color: var(--secondary-color);
+        }
+        
+        .sidebar {
+            background-color: var(--dark-color);
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .sidebar h3 {
+            color: var(--secondary-color);
+            border-bottom: 1px solid var(--secondary-color);
+            padding-bottom: 10px;
+        }
+        
+        .footer-custom {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 30px 0;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 1.5rem;
+            margin-right: 15px;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        
+        .gallery-img {
+            border-radius: 10px;
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+        
+        .gallery-img:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar Bootstrap -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <span class="fw-bold">Natanael Cano</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="biografia.html">Biografía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="canciones.html">Canciones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="multimedia.html">Multimedia</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <div class="container my-5">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 mb-4">
+                <div class="sidebar">
+                    <h3>Videos y Galería</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-camera-video me-2"></i>Videos Musicales</li>
+                        <li class="mb-2"><i class="bi bi-mic me-2"></i>Presentaciones en vivo</li>
+                        <li class="mb-2"><i class="bi bi-camera me-2"></i>Galería de fotos</li>
+                        <li class="mb-2"><i class="bi bi-broadcast me-2"></i>Entrevistas</li>
+                    </ul>
+                    
+                    <h3 class="mt-4">Contenido Adicional</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">• Detrás de cámaras</li>
+                        <li class="mb-2">• Sesiones acústicas</li>
+                        <li class="mb-2">• Colaboraciones especiales</li>
+                        <li class="mb-2">• Próximos lanzamientos</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Contenido Principal -->
+            <div class="col-lg-9">
+                <div class="card shadow-sm border-0 mb-4">
+                    <div class="card-body">
+                        <h1 class="card-title text-center mb-4">Multimedia de Natanael Cano</h1>
+                        
+<!-- Videos Destacados -->
+<h3 class="mb-4">Videos Destacados</h3>
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe src="https://www.youtube.com/embed/xh9ymx2bPjA"
+                    title="Natanael Cano - Amor Tumbado"
+                    allowfullscreen
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+        </div>
+        <h5 class="mt-2">
+            <a href="https://www.youtube.com/watch?v=xh9ymx2bPjA" target="_blank" class="text-decoration-none">
+                Amor Tumbado
+            </a>
+        </h5>
+        <p class="text-muted">Video oficial - 450M+ vistas</p>
+        <a href="https://www.youtube.com/watch?v=xh9ymx2bPjA" target="_blank" class="btn btn-danger btn-sm">Ver en YouTube</a>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe src="https://www.youtube.com/embed/gSpQburb0dM"
+                    title="Natanael Cano - Brillo"
+                    allowfullscreen
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+        </div>
+        <h5 class="mt-2">
+            <a href="https://www.youtube.com/watch?v=gSpQburb0dM" target="_blank" class="text-decoration-none">
+                Brillo
+            </a>
+        </h5>
+        <p class="text-muted">Video oficial - 200M+ vistas</p>
+        <a href="https://www.youtube.com/watch?v=gSpQburb0dM" target="_blank" class="btn btn-danger btn-sm">Ver en YouTube</a>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe src="https://www.youtube.com/embed/kJflWOiAc6I"
+                    title="Peso Pluma & Natanael Cano - PRC"
+                    allowfullscreen
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+        </div>
+        <h5 class="mt-2">
+            <a href="https://www.youtube.com/watch?v=kJflWOiAc6I" target="_blank" class="text-decoration-none">
+                PRC (con Peso Pluma)
+            </a>
+        </h5>
+        <p class="text-muted">Video oficial</p>
+        <a href="https://www.youtube.com/watch?v=kJflWOiAc6I" target="_blank" class="btn btn-danger btn-sm">Ver en YouTube</a>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe src="https://www.youtube.com/embed/AyoTYhkJyog"
+                    title="Natanael Cano - Arriba"
+                    allowfullscreen
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+        </div>
+        <h5 class="mt-2">
+            <a href="https://www.youtube.com/watch?v=AyoTYhkJyog" target="_blank" class="text-decoration-none">
+                Arriba
+            </a>
+        </h5>
+        <p class="text-muted">Video oficial</p>
+        <a href="https://www.youtube.com/watch?v=AyoTYhkJyog" target="_blank" class="btn btn-danger btn-sm">Ver en YouTube</a>
+    </div>
+</div>
+
+                        
+                        <!-- Galería de Fotos -->
+                        <h3 class="mt-5 mb-4">Galería de Fotos</h3>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <img src="galeria1.png" class="img-fluid gallery-img" alt="Natanael en concierto">
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <img src="galeria2.png" class="img-fluid gallery-img" alt="Natanael en el estudio">
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <img src="galeria3.png" class="img-fluid gallery-img" alt="Natanael con fans">
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <img src="galeria4.png" class="img-fluid gallery-img" alt="Natanael en presentación">
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <img src="galeria5.png" class="img-fluid gallery-img" alt="Natanael en entrevista">
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <img src="galeria6.png" class="img-fluid gallery-img" alt="Natanael en el escenario">
+                            </div>
+                        </div>
+                        
+                       <!-- Presentaciones en Vivo -->
+<h3 class="mt-5 mb-4">Presentaciones en Vivo</h3>
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe 
+                src="https://www.youtube.com/embed/ngqER8S_h9A"
+                title="Natanael Cano En Vivo Desde Tijuana, BC"
+                allowfullscreen
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+            </iframe>
+        </div>
+        <h5 class="mt-2">
+            <a href="https://www.youtube.com/watch?v=ngqER8S_h9A" target="_blank" class="text-decoration-none">
+                En Vivo: Tijuana, BC 2023
+            </a>
+        </h5>
+        <p class="text-muted">Concierto completo desde Tijuana</p>
+        <a href="https://www.youtube.com/watch?v=ngqER8S_h9A" target="_blank" class="btn btn-danger btn-sm">Ver en YouTube</a>
+    </div>
+
+    <div class="col-md-6 mb-4">
+        <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+            <iframe 
+                src="https://www.youtube.com/embed/ViuwM-kmfwc"
+                title="Natanael Cano Foro Sol 2024 Completo"
+                allowfullscreen
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+            </iframe>
+        </div>
+        <h5 class="mt-2">
+            <a href="https://www.youtube.com/watch?v=ViuwM-kmfwc" target="_blank" class="text-decoration-none">
+                Natanael Cano | Foro Sol 2024 (Completo)
+            </a>
+        </h5>
+        <p class="text-muted">Presentación completa en Foro Sol</p>
+        <a href="https://www.youtube.com/watch?v=ViuwM-kmfwc" target="_blank" class="btn btn-danger btn-sm">Ver en YouTube</a>
+    </div>
+</div>
+
+                        <!-- Estadísticas -->
+                        <div class="row mt-5 text-center">
+                            <div class="col-md-3 mb-3">
+                                <div class="card bg-primary text-white">
+                                    <div class="card-body">
+                                        <h2>5M+</h2>
+                                        <p>Suscriptores YouTube</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="card bg-success text-white">
+                                    <div class="card-body">
+                                        <h2>2B+</h2>
+                                        <p>Reproducciones Totales</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="card bg-warning text-dark">
+                                    <div class="card-body">
+                                        <h2>50+</h2>
+                                        <p>Videos Musicales virales</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3 mb-3">
+                                <div class="card bg-danger text-white">
+                                    <div class="card-body">
+                                        <h2>100+</h2>
+                                        <p>Conciertos Realizados</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-custom mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Natanael Cano</h5>
+                    <p>"El creador de los corridos tumbados"</p>
+                    <p>Contacto: info@natanaelcano.com</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>Derechos reservados © 2025</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                        <a href="#"><i class="bi bi-spotify"></i></a>
+                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
